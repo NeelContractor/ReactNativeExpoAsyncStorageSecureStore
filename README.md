@@ -1,9 +1,12 @@
 # Async Storage and Secure Store
 
-This is a practice app for storage methods in react native expo. Async Storage for storing normal data and Secure Store for storing sensitive data. 
+This is a practice app for storage methods in React Native Expo. It uses AsyncStorage for storing normal data and SecureStore for storing sensitive data.
 
 AsyncStorage → normal data (notes)
 SecureStore → sensitive data (secret key/token)
+
+<img src="https://github.com/NeelContractor/ReactNativeExpoAsyncStorageSecureStore/blob/main/assets/demo1.jpg" width="25%" height="25%">
+<img src="https://github.com/NeelContractor/ReactNativeExpoAsyncStorageSecureStore/blob/main/assets/demo2.jpg" width="25%" height="25%">
 
 ## AsyncStorage
 ```bash
